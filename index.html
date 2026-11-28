@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>安心修車與比價VIP｜歐系車與特斯拉車主限定 - 車勢股份有限公司</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter & Noto Sans TC -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+  
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Inter"', '"Noto Sans TC"', 'sans-serif'],
+          },
+          colors: {
+            carce: {
+              navy: '#0F2C59',
+              blue: '#1E3A8A',
+              slate: '#1E293B',
+              orange: '#EA580C',
+              orangeHover: '#C2410C',
+              gold: '#D97706',
+              goldLight: '#F59E0B',
+              surface: '#F8FAFC',
+              line: '#06C755',
+              lineHover: '#05b34c'
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-white text-carce-slate font-sans text-lg leading-relaxed antialiased selection:bg-carce-orange selection:text-white pb-24 lg:pb-0">
+
+  <!-- ==================== 頂部導覽列 (Sticky Navbar - 樂齡大字體優化) ==================== -->
+  <header class="sticky top-0 z-40 w-full bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20 md:h-24">
+        <!-- 左側：品牌標誌 -->
+        <a href="#" class="flex items-center gap-3.5 group focus:outline-none">
+          <div class="w-12 h-12 md:w-14 md:h-14 rounded-xl bg-gradient-to-br from-carce-navy to-carce-blue flex items-center justify-center text-white shadow-md group-hover:scale-105 transition-transform shrink-0">
+            <!-- 盾牌品牌圖示 -->
+            <svg class="w-7 h-7 md:w-8 md:h-8 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <div class="flex items-center gap-2">
+              <span class="text-xl md:text-2xl font-black tracking-tight text-carce-navy">車勢網</span>
+              <span class="text-base font-bold tracking-wider px-2 py-0.5 rounded bg-slate-100 text-slate-700">CARCE</span>
+            </div>
+            <span class="text-base md:text-lg font-bold text-carce-orange tracking-wide">安心修車與比價VIP</span>
+          </div>
+        </a>
+
+        <!-- 右側：桌面版導覽連結與雙 CTA -->
+        <nav class="hidden lg:flex items-center gap-6">
+          <a href="#about" class="text-lg font-bold text-slate-700 hover:text-carce-navy transition-colors">關於車勢</a>
+          <a href="#eligibility" class="text-lg font-bold text-slate-700 hover:text-carce-navy transition-colors">適用與收費</a>
+          <a href="#benefits" class="text-lg font-bold text-slate-700 hover:text-carce-navy transition-colors">VIP權益</a>
+          <a href="#steps" class="text-lg font-bold text-slate-700 hover:text-carce-navy transition-colors">使用步驟</a>
+          
+          <div class="flex items-center gap-3 pl-3 border-l border-slate-200">
+            <a href="https://lin.ee/84f98aG" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-5 py-3.5 min-h-[52px] rounded-xl text-lg font-bold text-white bg-carce-line hover:bg-carce-lineHover shadow-sm transition-all">
+              <svg class="w-5 h-5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
+              車勢車主專用LINE
+            </a>
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSdKxArsAdQmLEEohK2QYsk025002uIhvvJISl6EPLCjd_25JQ/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-5 py-3.5 min-h-[52px] rounded-xl text-lg font-bold text-white bg-carce-orange hover:bg-carce-orangeHover shadow-md shadow-orange-600/20 transition-all">
+              立即申請VIP
+            </a>
+          </div>
+        </nav>
+
+        <!-- 手機版漢堡選單按鈕 -->
+        <div class="flex items-center lg:hidden">
+          <button id="mobile-menu-btn" type="button" aria-label="開啟選單" class="p-3 rounded-xl text-slate-700 hover:text-carce-navy hover:bg-slate-100 focus:outline-none transition-colors">
+            <svg id="menu-icon-open" class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <svg id="menu-icon-close" class="w-8 h-8 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 手機版下拉導覽抽屜 -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-slate-200 px-4 pt-3 pb-6 space-y-2.5 shadow-xl">
+      <a href="#about" onclick="closeMobileMenu()" class="block px-4 py-3.5 rounded-xl text-xl font-bold text-slate-800 hover:bg-slate-50 hover:text-carce-navy">關於車勢</a>
+      <a href="#eligibility" onclick="closeMobileMenu()" class="block px-4 py-3.5 rounded-xl text-xl font-bold text-slate-800 hover:bg-slate-50 hover:text-carce-navy">適用對象與收費</a>
+      <a href="#benefits" onclick="closeMobileMenu()" class="block px-4 py-3.5 rounded-xl text-xl font-bold text-slate-800 hover:bg-slate-50 hover:text-carce-navy">VIP六大權益</a>
+      <a href="#steps" onclick="closeMobileMenu()" class="block px-4 py-3.5 rounded-xl text-xl font-bold text-slate-800 hover:bg-slate-50 hover:text-carce-navy">使用步驟</a>
+      <div class="pt-4 border-t border-slate-100 grid grid-cols-1 sm:grid-cols-2 gap-3">
+        <a href="https://lin.ee/84f98aG" target="_blank" rel="noopener noreferrer" onclick="closeMobileMenu()" class="w-full flex items-center justify-center gap-2 px-5 py-4 min-h-[56px] rounded-xl text-lg font-bold text-white bg-carce-line hover:bg-carce-lineHover shadow-sm">
+          車勢車主專用LINE
+        </a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSdKxArsAdQmLEEohK2QYsk025002uIhvvJISl6EPLCjd_25JQ/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" onclick="closeMobileMenu()" class="w-full flex items-center justify-center gap-2 px-5 py-4 min-h-[56px] rounded-xl text-lg font-bold text-white bg-carce-orange hover:bg-carce-orangeHover shadow-sm">
+          立即申請VIP
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== HERO 主視覺區塊 ==================== -->
+  <section class="relative overflow-hidden bg-gradient-to-br from-[#091C3A] via-carce-navy to-carce-blue text-white">
+    <!-- 科技網格與幾何光暈底紋 -->
+    <div class="absolute inset-0 opacity-15 pointer-events-none">
+      <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <pattern id="tech-grid" width="48" height="48" patternUnits="userSpaceOnUse">
+            <path d="M 48 0 L 0 0 0 48" fill="none" stroke="rgba(255,255,255,0.35)" stroke-width="1"/>
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#tech-grid)" />
+      </svg>
+    </div>
+    <div class="absolute -top-24 -right-24 w-96 h-96 bg-blue-500/20 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute -bottom-32 -left-20 w-80 h-80 bg-amber-500/15 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 md:py-20 lg:py-24">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        
+        <!-- 左側主要文案區 (7 cols) -->
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+          <!-- 醒目限定標籤 -->
+          <div class="inline-flex items-center gap-2.5 px-5 py-2 rounded-full bg-amber-500/20 border border-amber-400/50 text-amber-300 text-base sm:text-lg font-bold tracking-wide shadow-sm">
+            <span class="w-2.5 h-2.5 rounded-full bg-amber-400 animate-pulse"></span>
+            歐系車與特斯拉車主限定
+          </div>
+
+          <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black tracking-tight leading-tight text-white">
+            安心修車與比價 <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-300 via-amber-400 to-orange-400">VIP</span>
+          </h1>
+
+          <p class="text-xl sm:text-2xl font-bold text-blue-100 tracking-wide leading-relaxed">
+            線上報價比價 <span class="text-amber-400 mx-1">×</span> 高品質零件 <span class="text-amber-400 mx-1">×</span> 嚴選專業施工 <span class="text-amber-400 mx-1">×</span> 雲端養車履歷
+          </p>
+
+          <p class="text-lg sm:text-xl text-slate-100 leading-[1.85] max-w-2xl mx-auto lg:mx-0">
+            幫您的維修費用線上報價，或者和別家保修廠比價，再幫您安排當地專業的進場修復，還有雲端消費紀錄可線上查詢，讓您安心又省時便利。
+          </p>
+
+          <!-- 雙行動呼籲按鈕 -->
+          <div class="pt-3 flex flex-col sm:flex-row items-stretch sm:items-center justify-center lg:justify-start gap-4">
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSdKxArsAdQmLEEohK2QYsk025002uIhvvJISl6EPLCjd_25JQ/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2.5 px-6 py-4 min-h-[58px] rounded-xl text-lg sm:text-xl font-bold text-white bg-gradient-to-r from-carce-orange to-orange-500 hover:from-carce-orangeHover hover:to-orange-600 shadow-lg shadow-orange-600/30 transition-all transform hover:-translate-y-0.5">
+              <svg class="w-6 h-6 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+              歐系車與TESLA車主申請VIP表單
+            </a>
+            <a href="https://lin.ee/84f98aG" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2.5 px-6 py-4 min-h-[58px] rounded-xl text-lg sm:text-xl font-bold text-white bg-carce-line hover:bg-carce-lineHover shadow-lg shadow-emerald-600/25 transition-all transform hover:-translate-y-0.5">
+              <svg class="w-6 h-6 fill-current shrink-0" viewBox="0 0 24 24"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
+              加入車勢車主專用LINE
+            </a>
+          </div>
+        </div>
+
+        <!-- 右側核心價格亮點卡片 (5 cols) -->
+        <div class="lg:col-span-5">
+          <div class="relative rounded-2xl bg-white/10 backdrop-blur-md border border-white/25 p-6 sm:p-8 shadow-2xl">
+            <div class="absolute -top-4 right-6 px-4 py-1.5 rounded-full bg-gradient-to-r from-amber-500 to-orange-500 text-white text-base font-extrabold tracking-wider shadow">
+              高 CP 值養車首選
+            </div>
+
+            <div class="space-y-6">
+              <div class="flex items-center justify-between border-b border-white/20 pb-5">
+                <div>
+                  <p class="text-base font-bold text-blue-200 tracking-wider">VIP 專屬會員年費</p>
+                  <div class="flex items-baseline gap-2 mt-1.5">
+                    <span class="text-xl font-bold text-amber-300">NT$</span>
+                    <span class="text-5xl sm:text-6xl font-black text-white tracking-tight">900</span>
+                    <span class="text-lg text-blue-100 font-bold">/ 年（單一車輛）</span>
+                  </div>
+                </div>
+                <div class="w-14 h-14 rounded-2xl bg-amber-400/20 border border-amber-400/30 flex items-center justify-center text-amber-300 shrink-0">
+                  <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                </div>
+              </div>
+
+              <!-- 節省對比亮點 -->
+              <div class="rounded-xl bg-gradient-to-r from-amber-500/25 to-orange-500/25 border border-amber-400/40 p-5">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-lg font-bold text-amber-200">平均一年幫您省下</span>
+                  <span class="text-3xl sm:text-4xl font-black text-amber-300">NT$ 6,000</span>
+                </div>
+                <p class="text-base text-blue-100 mt-2 leading-relaxed">估價單透明比價 ＋ 高品質零件直購優惠，一次保養即回本！</p>
+              </div>
+
+              <!-- 4 項快速保障摘要 -->
+              <ul class="space-y-3 text-lg text-white font-medium">
+                <li class="flex items-start gap-3">
+                  <span class="w-6 h-6 mt-1 rounded-full bg-emerald-500/30 text-emerald-300 flex items-center justify-center text-base font-bold shrink-0">✓</span>
+                  <span>他廠估價單線上比價與高品質零件直購</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="w-6 h-6 mt-1 rounded-full bg-emerald-500/30 text-emerald-300 flex items-center justify-center text-base font-bold shrink-0">✓</span>
+                  <span>依品牌推薦專業認證施工保修廠</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="w-6 h-6 mt-1 rounded-full bg-emerald-500/30 text-emerald-300 flex items-center justify-center text-base font-bold shrink-0">✓</span>
+                  <span>入會半年內贈送免費道路救援 1 次</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="w-6 h-6 mt-1 rounded-full bg-emerald-500/30 text-emerald-300 flex items-center justify-center text-base font-bold shrink-0">✓</span>
+                  <span>消費詐騙最高額外賠償 NT$10,000 紅包</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 關於我們車勢網 (About Carce) ==================== -->
+  <section id="about" class="py-16 md:py-24 bg-white border-b border-slate-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-4xl mx-auto text-center space-y-5">
+        <span class="inline-block px-4 py-1.5 rounded-full bg-blue-50 text-carce-blue text-base font-extrabold tracking-wider uppercase">
+          ABOUT CARCE • 平台公信力
+        </span>
+        <h2 class="text-3xl sm:text-4xl md:text-5xl font-black text-carce-navy tracking-tight">
+          關於我們：車勢網
+        </h2>
+        <p class="text-lg sm:text-xl text-slate-700 leading-[1.85]">
+          車勢網（<a href="http://www.carce.cc" target="_blank" rel="noopener noreferrer" class="text-carce-blue font-bold underline decoration-blue-400 hover:text-carce-orange transition-colors">www.carce.cc</a>）是 <strong class="text-carce-navy">2014 年成立</strong>，已是國內知名且具公信力的修車保養網路平台，全台有數百家保修廠合作，每年超過一百萬次車主造訪網站。
+        </p>
+      </div>
+
+      <!-- 三組關鍵數據看板 -->
+      <div class="mt-12 md:mt-14 grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+        <div class="rounded-2xl bg-carce-surface border border-slate-200 p-7 sm:p-9 text-center shadow-sm hover:shadow-md transition-shadow">
+          <div class="w-14 h-14 mx-auto mb-5 rounded-xl bg-blue-100 text-carce-navy flex items-center justify-center">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+          </div>
+          <div class="text-4xl sm:text-5xl font-black text-carce-navy">2014 年</div>
+          <div class="mt-2 text-lg sm:text-xl font-bold text-carce-orange">深耕台灣汽車保修產業</div>
+          <p class="mt-3 text-base sm:text-lg text-slate-600 leading-relaxed">逾十年平台營運實績，建立透明可靠的修車評價與媒合機制</p>
+        </div>
+
+        <div class="rounded-2xl bg-carce-surface border border-slate-200 p-7 sm:p-9 text-center shadow-sm hover:shadow-md transition-shadow">
+          <div class="w-14 h-14 mx-auto mb-5 rounded-xl bg-blue-100 text-carce-navy flex items-center justify-center">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+          </div>
+          <div class="text-4xl sm:text-5xl font-black text-carce-navy">數百家</div>
+          <div class="mt-2 text-lg sm:text-xl font-bold text-carce-orange">全台嚴選保修廠合作</div>
+          <p class="mt-3 text-base sm:text-lg text-slate-600 leading-relaxed">涵蓋各歐系專修與電動車專業技師團隊，依車款精準推薦</p>
+        </div>
+
+        <div class="rounded-2xl bg-carce-surface border border-slate-200 p-7 sm:p-9 text-center shadow-sm hover:shadow-md transition-shadow">
+          <div class="w-14 h-14 mx-auto mb-5 rounded-xl bg-blue-100 text-carce-navy flex items-center justify-center">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+          </div>
+          <div class="text-4xl sm:text-5xl font-black text-carce-navy">100 萬+</div>
+          <div class="mt-2 text-lg sm:text-xl font-bold text-carce-orange">每年車主造訪人次</div>
+          <p class="mt-3 text-base sm:text-lg text-slate-600 leading-relaxed">廣大車主信賴首選，累積海量真實保修數據與比價經驗</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 適合對象與收費標準 (Eligibility & Pricing) ==================== -->
+  <section id="eligibility" class="py-16 md:py-24 bg-carce-surface">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-12 md:mb-14">
+        <span class="inline-block px-4 py-1.5 rounded-full bg-orange-100 text-carce-orange text-base font-extrabold tracking-wider uppercase">
+          ELIGIBILITY & MEMBERSHIP
+        </span>
+        <h2 class="mt-3 text-3xl sm:text-4xl md:text-5xl font-black text-carce-navy tracking-tight">
+          適合對象與收費
+        </h2>
+        <p class="mt-4 text-lg sm:text-xl text-slate-700 leading-relaxed">
+          專為歐系車與特斯拉車主量身打造，提供高品質零件比價與專人對接服務
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+        <!-- 左欄：限定車款與服務地區 (7 cols) -->
+        <div class="lg:col-span-7 rounded-2xl bg-white border border-slate-200 p-6 sm:p-9 shadow-sm flex flex-col justify-between space-y-8">
+          <div>
+            <div class="flex items-center gap-3 mb-4">
+              <span class="w-10 h-10 rounded-xl bg-carce-navy text-white flex items-center justify-center font-black text-lg shrink-0">01</span>
+              <h3 class="text-xl sm:text-2xl font-extrabold text-carce-navy">加入對象：限定車款品牌</h3>
+            </div>
+            <p class="text-lg text-slate-700 mb-5 leading-relaxed">
+              現階段只限 <strong class="text-carce-navy">TESLA、BMW、BENZ、AUDI、VW、SKODA、VOLVO、PORSCHE、FERRARI</strong> 車主加入：
+            </p>
+            
+            <!-- 9 大品牌徽章標籤（全部採用統一視覺樣式，不對 TESLA 做特別顏色處理） -->
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 sm:gap-4">
+              <div class="flex items-center justify-center gap-2.5 py-3.5 px-4 rounded-xl bg-slate-50 text-carce-navy font-extrabold text-lg tracking-wider border border-slate-300 shadow-xs">
+                <span class="w-2.5 h-2.5 rounded-full bg-carce-blue"></span>TESLA
+              </div>
+              <div class="flex items-center justify-center gap-2.5 py-3.5 px-4 rounded-xl bg-slate-50 text-carce-navy font-extrabold text-lg tracking-wider border border-slate-300 shadow-xs">
+                <span class="w-2.5 h-2.5 rounded-full bg-carce-blue"></span>BMW
+              </div>
+              <div class="flex items-center justify-center gap-2.5 py-3.5 px-4 rounded-xl bg-slate-50 text-carce-navy font-extrabold text-lg tracking-wider border border-slate-300 shadow-xs">
+                <span class="w-2.5 h-2.5 rounded-full bg-carce-blue"></span>BENZ
+              </div>
+              <div class="flex items-center justify-center gap-2.5 py-3.5 px-4 rounded-xl bg-slate-50 text-carce-navy font-extrabold text-lg tracking-wider border border-slate-300 shadow-xs">
+                <span class="w-2.5 h-2.5 rounded-full bg-carce-blue"></span>AUDI
+              </div>
+              <div class="flex items-center justify-center gap-2.5 py-3.5 px-4 rounded-xl bg-slate-50 text-carce-navy font-extrabold text-lg tracking-wider border border-slate-300 shadow-xs">
+                <span class="w-2.5 h-2.5 rounded-full bg-carce-blue"></span>VW
+              </div>
+              <div class="flex items-center justify-center gap-2.5 py-3.5 px-4 rounded-xl bg-slate-50 text-carce-navy font-extrabold text-lg tracking-wider border border-slate-300 shadow-xs">
+                <span class="w-2.5 h-2.5 rounded-full bg-carce-blue"></span>SKODA
+              </div>
+              <div class="flex items-center justify-center gap-2.5 py-3.5 px-4 rounded-xl bg-slate-50 text-carce-navy font-extrabold text-lg tracking-wider border border-slate-300 shadow-xs">
+                <span class="w-2.5 h-2.5 rounded-full bg-carce-blue"></span>VOLVO
+              </div>
+              <div class="flex items-center justify-center gap-2.5 py-3.5 px-4 rounded-xl bg-slate-50 text-carce-navy font-extrabold text-lg tracking-wider border border-slate-300 shadow-xs">
+                <span class="w-2.5 h-2.5 rounded-full bg-carce-blue"></span>PORSCHE
+              </div>
+              <div class="flex items-center justify-center gap-2.5 py-3.5 px-4 rounded-xl bg-slate-50 text-carce-navy font-extrabold text-lg tracking-wider border border-slate-300 shadow-xs">
+                <span class="w-2.5 h-2.5 rounded-full bg-carce-blue"></span>FERRARI
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-6 border-t border-slate-200">
+            <div class="flex items-center gap-3 mb-4">
+              <span class="w-10 h-10 rounded-xl bg-carce-blue text-white flex items-center justify-center font-black text-lg shrink-0">02</span>
+              <h3 class="text-xl sm:text-2xl font-extrabold text-carce-navy">維修保養服務區域</h3>
+            </div>
+            <p class="text-lg text-slate-700 mb-4 leading-relaxed">
+              維修保養區域涵蓋以下 7 大都會地區：
+            </p>
+            <div class="flex flex-wrap gap-3">
+              <span class="px-4 py-2 rounded-xl bg-blue-50 text-carce-navy font-extrabold text-lg border border-blue-200">大台北</span>
+              <span class="px-4 py-2 rounded-xl bg-blue-50 text-carce-navy font-extrabold text-lg border border-blue-200">桃園</span>
+              <span class="px-4 py-2 rounded-xl bg-blue-50 text-carce-navy font-extrabold text-lg border border-blue-200">新竹</span>
+              <span class="px-4 py-2 rounded-xl bg-blue-50 text-carce-navy font-extrabold text-lg border border-blue-200">苗栗</span>
+              <span class="px-4 py-2 rounded-xl bg-blue-50 text-carce-navy font-extrabold text-lg border border-blue-200">台中</span>
+              <span class="px-4 py-2 rounded-xl bg-blue-50 text-carce-navy font-extrabold text-lg border border-blue-200">台南</span>
+              <span class="px-4 py-2 rounded-xl bg-blue-50 text-carce-navy font-extrabold text-lg border border-blue-200">高雄</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 右欄：VIP 會費方案 (5 cols) -->
+        <div class="lg:col-span-5 rounded-2xl bg-gradient-to-b from-carce-navy to-[#0A1E3F] text-white p-6 sm:p-9 shadow-xl border border-blue-900 flex flex-col justify-between relative overflow-hidden">
+          <div class="absolute top-0 right-0 w-36 h-36 bg-amber-400/10 rounded-bl-full pointer-events-none"></div>
+          
+          <div>
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-400/20 text-amber-300 text-base font-bold mb-4">
+              VIP 年費方案
+            </div>
+            <h3 class="text-2xl sm:text-3xl font-black text-white">超值會員年費</h3>
+            <p class="text-lg text-blue-100 mt-2 font-medium">一台車輛（需同車牌 / 車身號碼）</p>
+
+            <div class="my-7 p-6 rounded-2xl bg-white/10 border border-white/20">
+              <div class="flex items-baseline gap-2">
+                <span class="text-2xl font-bold text-amber-400">NT$</span>
+                <span class="text-5xl sm:text-6xl font-black text-white tracking-tight">900</span>
+                <span class="text-xl font-bold text-blue-100">/ 一年費用</span>
+              </div>
+              <div class="mt-4 pt-4 border-t border-white/20 flex items-center justify-between gap-2 text-lg">
+                <span class="text-blue-100 font-medium">平均一年幫您省</span>
+                <span class="font-black text-amber-300 text-xl sm:text-2xl">六千元</span>
+              </div>
+            </div>
+
+            <div class="space-y-3.5 text-base sm:text-lg text-blue-100 leading-relaxed">
+              <p class="flex items-start gap-2.5">
+                <span class="text-amber-400 font-bold">•</span>
+                <span>一台車輛（需同車牌/車身號碼）一年費用九百元，確保零件規格查詢與雲端養車履歷精準無誤。</span>
+              </p>
+              <p class="flex items-start gap-2.5">
+                <span class="text-amber-400 font-bold">•</span>
+                <span>即享專人線上比價、高品質零件優惠及半年內免費道路救援一次。</span>
+              </p>
+            </div>
+          </div>
+
+          <div class="mt-8">
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSdKxArsAdQmLEEohK2QYsk025002uIhvvJISl6EPLCjd_25JQ/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center py-4 px-6 min-h-[58px] rounded-xl bg-carce-orange hover:bg-carce-orangeHover text-white font-bold text-lg sm:text-xl shadow-lg shadow-orange-600/30 transition-all text-center">
+              立即填寫申請 VIP 表單
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== VIP 六大尊榮服務說明 (6 Core VIP Benefits) ==================== -->
+  <section id="benefits" class="py-16 md:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="inline-block px-4 py-1.5 rounded-full bg-blue-50 text-carce-blue text-base font-extrabold tracking-wider uppercase">
+          VIP EXCLUSIVE BENEFITS
+        </span>
+        <h2 class="mt-3 text-3xl sm:text-4xl md:text-5xl font-black text-carce-navy tracking-tight">
+          VIP 服務說明
+        </h2>
+        <p class="mt-4 text-lg sm:text-xl text-slate-700 leading-relaxed">
+          從零件比價、高品質零件直購到嚴選保修廠與售後理賠保障，全方位守護您的愛車
+        </p>
+      </div>
+
+      <!-- 3x2 響應式卡片網格 -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7 lg:gap-8">
+        
+        <!-- 權益 1 -->
+        <div class="group rounded-2xl bg-white border border-slate-200 p-7 sm:p-8 shadow-sm hover:shadow-lg hover:border-carce-blue/40 transition-all">
+          <div class="flex items-center justify-between mb-5">
+            <div class="w-14 h-14 rounded-xl bg-orange-50 text-carce-orange flex items-center justify-center group-hover:bg-carce-orange group-hover:text-white transition-colors">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+            </div>
+            <span class="text-base font-black text-slate-400 group-hover:text-carce-orange transition-colors">服務 01</span>
+          </div>
+          <h3 class="text-xl sm:text-2xl font-extrabold text-carce-navy mb-3">提供線上省錢比價</h3>
+          <p class="text-lg text-slate-700 leading-[1.8]">
+            您可以拿非我們旗下店家的估價單，我們可以進行報價與比價，讓維修項目與價格完全透明。
+          </p>
+        </div>
+
+        <!-- 權益 2 -->
+        <div class="group rounded-2xl bg-white border border-slate-200 p-7 sm:p-8 shadow-sm hover:shadow-lg hover:border-carce-blue/40 transition-all">
+          <div class="flex items-center justify-between mb-5">
+            <div class="w-14 h-14 rounded-xl bg-blue-50 text-carce-blue flex items-center justify-center group-hover:bg-carce-blue group-hover:text-white transition-colors">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg>
+            </div>
+            <span class="text-base font-black text-slate-400 group-hover:text-carce-blue transition-colors">服務 02</span>
+          </div>
+          <h3 class="text-xl sm:text-2xl font-extrabold text-carce-navy mb-3">提供線上採購品質保障的高品質零件</h3>
+          <p class="text-lg text-slate-700 leading-[1.8]">
+            您可以直接網路和我們購買高品質零件與保養套餐，我們的商品不會有像其他網路假貨，且我們價格通常會比一般店家現場報價優惠。
+          </p>
+        </div>
+
+        <!-- 權益 3 -->
+        <div class="group rounded-2xl bg-white border border-slate-200 p-7 sm:p-8 shadow-sm hover:shadow-lg hover:border-carce-blue/40 transition-all">
+          <div class="flex items-center justify-between mb-5">
+            <div class="w-14 h-14 rounded-xl bg-blue-50 text-carce-blue flex items-center justify-center group-hover:bg-carce-blue group-hover:text-white transition-colors">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            </div>
+            <span class="text-base font-black text-slate-400 group-hover:text-carce-blue transition-colors">服務 03</span>
+          </div>
+          <h3 class="text-xl sm:text-2xl font-extrabold text-carce-navy mb-3">安排超專業施工店家</h3>
+          <p class="text-lg text-slate-700 leading-[1.8]">
+            您可攜帶料件到我們推薦的專業店家去，或是直接請店家現場報價叫貨。我們會依照您的汽車品牌，推薦擅長的店家。
+          </p>
+        </div>
+
+        <!-- 權益 4 -->
+        <div class="group rounded-2xl bg-white border border-slate-200 p-7 sm:p-8 shadow-sm hover:shadow-lg hover:border-carce-blue/40 transition-all">
+          <div class="flex items-center justify-between mb-5">
+            <div class="w-14 h-14 rounded-xl bg-blue-50 text-carce-blue flex items-center justify-center group-hover:bg-carce-blue group-hover:text-white transition-colors">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"/></svg>
+            </div>
+            <span class="text-base font-black text-slate-400 group-hover:text-carce-blue transition-colors">服務 04</span>
+          </div>
+          <h3 class="text-xl sm:text-2xl font-extrabold text-carce-navy mb-3">雲端養車履歷可查詢</h3>
+          <p class="text-lg text-slate-700 leading-[1.8]">
+            您在我們旗下的所有店家消費紀錄，都可以登入會員後台查詢，完整保存愛車保養維修明細。
+          </p>
+        </div>
+
+        <!-- 權益 5 -->
+        <div class="group rounded-2xl bg-white border border-slate-200 p-7 sm:p-8 shadow-sm hover:shadow-lg hover:border-carce-blue/40 transition-all">
+          <div class="flex items-center justify-between mb-5">
+            <div class="w-14 h-14 rounded-xl bg-amber-50 text-carce-gold flex items-center justify-center group-hover:bg-carce-gold group-hover:text-white transition-colors">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+            </div>
+            <span class="text-base font-black text-slate-400 group-hover:text-carce-gold transition-colors">服務 05</span>
+          </div>
+          <h3 class="text-xl sm:text-2xl font-extrabold text-carce-navy mb-3">贈送道路救援一次</h3>
+          <p class="text-lg text-slate-700 leading-[1.8]">
+            您成為 VIP 的半年內，提供免費道路救援一次，行車出遊多一層安心保障。
+          </p>
+        </div>
+
+        <!-- 權益 6 -->
+        <div class="group rounded-2xl bg-gradient-to-br from-amber-50/80 to-orange-50/70 border border-amber-300 p-7 sm:p-8 shadow-sm hover:shadow-lg transition-all">
+          <div class="flex items-center justify-between mb-5">
+            <div class="w-14 h-14 rounded-xl bg-amber-500 text-white flex items-center justify-center shadow-sm">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+            </div>
+            <span class="text-base font-black text-amber-700">服務 06 • 獨家保障</span>
+          </div>
+          <h3 class="text-xl sm:text-2xl font-extrabold text-carce-navy mb-3">消費詐騙理賠金</h3>
+          <p class="text-lg text-slate-800 leading-[1.8]">
+            若您在我們旗下店家有消費糾紛，可以和我們申訴。若我們旗下店家有詐騙行為，除了店家的賠償以外，<strong class="text-carce-orange">我們最高可額外多賠償一萬元紅包</strong>。
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== VIP 五大使用步驟 (5-Step Workflow) ==================== -->
+  <section id="steps" class="py-16 md:py-24 bg-carce-surface border-t border-slate-200/70">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="inline-block px-4 py-1.5 rounded-full bg-blue-100 text-carce-navy text-base font-extrabold tracking-wider uppercase">
+          HOW IT WORKS • 服務流程
+        </span>
+        <h2 class="mt-3 text-3xl sm:text-4xl md:text-5xl font-black text-carce-navy tracking-tight">
+          使用步驟
+        </h2>
+        <p class="mt-4 text-lg sm:text-xl text-slate-700 leading-relaxed">
+          簡單五步驟，從申請入會、線上比價叫料到預約專業保修廠與雲端履歷建檔一次搞定
+        </p>
+      </div>
+
+      <!-- 垂直時間軸步驟卡片 -->
+      <div class="relative space-y-7 md:space-y-9">
+        <!-- 桌面版左側連接線 -->
+        <div class="hidden md:block absolute left-9 top-9 bottom-9 w-1 bg-gradient-to-b from-carce-navy via-carce-blue to-carce-orange rounded-full"></div>
+
+        <!-- 步驟一 -->
+        <div class="relative flex flex-col md:flex-row gap-5 md:gap-7 items-start">
+          <div class="z-10 flex items-center justify-center px-4 h-14 md:w-20 md:h-20 rounded-2xl bg-carce-navy text-white font-black text-lg md:text-xl shadow-md shrink-0">
+            步驟一
+          </div>
+          <div class="flex-1 w-full rounded-2xl bg-white border border-slate-200 p-6 sm:p-8 shadow-sm">
+            <h3 class="text-xl sm:text-2xl font-extrabold text-carce-navy mb-3">加入我們</h3>
+            <p class="text-lg text-slate-700 leading-[1.85]">
+              線上填寫表單且線上匯款支付一年 <strong class="text-carce-orange">九百元</strong> 的會員費，加入車勢的車主專用 LINE，告知您 <strong class="text-carce-navy">匯款後五碼</strong> 以及您的 <strong class="text-carce-navy">車牌</strong>。
+            </p>
+            <div class="mt-5 flex flex-col sm:flex-row flex-wrap gap-3">
+              <a href="https://docs.google.com/forms/d/e/1FAIpQLSdKxArsAdQmLEEohK2QYsk025002uIhvvJISl6EPLCjd_25JQ/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-5 py-3 min-h-[50px] rounded-xl bg-orange-50 text-carce-orange border border-orange-200 font-bold text-lg hover:bg-carce-orange hover:text-white transition-colors">
+                → 前往填寫 VIP 申請表單
+              </a>
+              <a href="https://lin.ee/84f98aG" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-5 py-3 min-h-[50px] rounded-xl bg-emerald-50 text-emerald-700 border border-emerald-200 font-bold text-lg hover:bg-carce-line hover:text-white transition-colors">
+                → 加入車勢車主專用 LINE
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 步驟二 -->
+        <div class="relative flex flex-col md:flex-row gap-5 md:gap-7 items-start">
+          <div class="z-10 flex items-center justify-center px-4 h-14 md:w-20 md:h-20 rounded-2xl bg-carce-blue text-white font-black text-lg md:text-xl shadow-md shrink-0">
+            步驟二
+          </div>
+          <div class="flex-1 w-full rounded-2xl bg-white border border-slate-200 p-6 sm:p-8 shadow-sm">
+            <h3 class="text-xl sm:text-2xl font-extrabold text-carce-navy mb-3">專人線上服務</h3>
+            <p class="text-lg text-slate-700 leading-[1.85]">
+              車勢客服會將您另外加入到 <strong class="text-carce-navy">VIP 車主專用 LINE</strong>，您日後要修車要線上估價、線上報價、尋找推薦車廠，都是透過 VIP 車主專用 LINE 請專員替您服務。
+            </p>
+            <!-- 醒目提醒標示 -->
+            <div class="mt-5 p-4 sm:p-5 rounded-xl bg-amber-50 border border-amber-300 flex items-start gap-3">
+              <svg class="w-6 h-6 text-amber-600 shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>
+              <p class="text-lg font-bold text-amber-950 leading-relaxed">
+                注意：無法線上詢問與診斷車況，必須要進場請專業技師檢查。
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 步驟三 -->
+        <div class="relative flex flex-col md:flex-row gap-5 md:gap-7 items-start">
+          <div class="z-10 flex items-center justify-center px-4 h-14 md:w-20 md:h-20 rounded-2xl bg-carce-blue text-white font-black text-lg md:text-xl shadow-md shrink-0">
+            步驟三
+          </div>
+          <div class="flex-1 w-full rounded-2xl bg-white border border-slate-200 p-6 sm:p-8 shadow-sm">
+            <h3 class="text-xl sm:text-2xl font-extrabold text-carce-navy mb-3">估價與叫料</h3>
+            <p class="text-lg text-slate-700 mb-5 leading-relaxed">
+              確認維修保養項目後，您可依照自身需求選擇以下兩種方式：
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div class="p-5 rounded-xl bg-blue-50/80 border border-blue-200">
+                <span class="inline-block px-3 py-1 rounded-lg bg-carce-blue text-white text-base font-bold mb-3">方式 A：先向車勢買高品質零件</span>
+                <p class="text-lg text-slate-800 leading-[1.8]">
+                  您可以選擇先和我們線上付款買高品質零件（比較便宜），零件送到您住所。您再攜帶零件到我們推薦安裝店家支付工資去保養維修，也可以您自己找店家安裝。
+                </p>
+              </div>
+              <div class="p-5 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="inline-block px-3 py-1 rounded-lg bg-slate-700 text-white text-base font-bold mb-3">方式 B：推薦店家現場評估叫貨</span>
+                <p class="text-lg text-slate-800 leading-[1.8]">
+                  或者直接到我們推薦的專業店家去現場評估，請店家現場報價與安裝，款項直接付給店家。
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 步驟四 -->
+        <div class="relative flex flex-col md:flex-row gap-5 md:gap-7 items-start">
+          <div class="z-10 flex items-center justify-center px-4 h-14 md:w-20 md:h-20 rounded-2xl bg-carce-blue text-white font-black text-lg md:text-xl shadow-md shrink-0">
+            步驟四
+          </div>
+          <div class="flex-1 w-full rounded-2xl bg-white border border-slate-200 p-6 sm:p-8 shadow-sm">
+            <h3 class="text-xl sm:text-2xl font-extrabold text-carce-navy mb-3">線上預約店家</h3>
+            <p class="text-lg text-slate-700 leading-[1.85]">
+              我們會提供您店家的網路專業介紹，包含他的 <strong class="text-carce-navy">專業項目、證照、經歷、服務內容</strong>，以及 <strong class="text-carce-blue">線上預約網址</strong>。
+            </p>
+          </div>
+        </div>
+
+        <!-- 步驟五 -->
+        <div class="relative flex flex-col md:flex-row gap-5 md:gap-7 items-start">
+          <div class="z-10 flex items-center justify-center px-4 h-14 md:w-20 md:h-20 rounded-2xl bg-carce-orange text-white font-black text-lg md:text-xl shadow-md shrink-0">
+            步驟五
+          </div>
+          <div class="flex-1 w-full rounded-2xl bg-white border border-slate-200 p-6 sm:p-8 shadow-sm">
+            <h3 class="text-xl sm:text-2xl font-extrabold text-carce-navy mb-3">愛車履歷建檔</h3>
+            <p class="text-lg text-slate-700 leading-[1.85]">
+              愛車保養維修完之後，您將消費單據拍照上傳到車勢網，車勢會將您的愛車履歷建檔保存，供您日後登入會員查詢消費紀錄。
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 底部雙軌行動呼籲區塊 (Bottom Dual CTA) ==================== -->
+  <section class="py-16 md:py-24 bg-gradient-to-r from-carce-navy via-[#133873] to-carce-blue text-white relative overflow-hidden">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+      <span class="inline-block px-4 py-1.5 rounded-full bg-amber-400/20 text-amber-300 text-base font-extrabold tracking-wider mb-5">
+        歐系車與 TESLA 車主專屬通道
+      </span>
+      <h2 class="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight">
+        立即加入車勢 VIP，開啟安心省錢的養車體驗
+      </h2>
+      <p class="mt-4 text-lg sm:text-xl text-blue-100 max-w-3xl mx-auto leading-relaxed">
+        VIP 年費只要九百元，平均一年幫您省六千元！請點擊下方按鈕填寫申請表單並加入車勢車主專用 LINE。
+      </p>
+
+      <div class="mt-10 flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-4 max-w-3xl mx-auto">
+        <a href="https://lin.ee/84f98aG" target="_blank" rel="noopener noreferrer" class="flex-1 inline-flex items-center justify-center gap-3 px-6 py-4 min-h-[60px] rounded-xl text-lg sm:text-xl font-bold text-white bg-carce-line hover:bg-carce-lineHover shadow-xl shadow-black/20 transition-all transform hover:-translate-y-0.5">
+          <svg class="w-7 h-7 fill-current shrink-0" viewBox="0 0 24 24"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
+          車勢車主專用LINE
+        </a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSdKxArsAdQmLEEohK2QYsk025002uIhvvJISl6EPLCjd_25JQ/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="flex-1 inline-flex items-center justify-center gap-3 px-6 py-4 min-h-[60px] rounded-xl text-lg sm:text-xl font-bold text-white bg-carce-orange hover:bg-carce-orangeHover shadow-xl shadow-black/20 transition-all transform hover:-translate-y-0.5">
+          <svg class="w-7 h-7 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/></svg>
+          歐系車與TESLA車主申請VIP表單
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 頁尾 (Footer - 大字體優化) ==================== -->
+  <footer class="bg-slate-900 text-slate-300 py-12 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+        <div class="text-center md:text-left">
+          <div class="flex items-center justify-center md:justify-start gap-2.5 text-white font-black text-xl sm:text-2xl">
+            <span>車勢股份有限公司</span>
+            <span class="text-base font-bold px-2.5 py-0.5 rounded bg-slate-800 text-slate-300">CARCE CO., LTD.</span>
+          </div>
+          <p class="text-base sm:text-lg text-slate-300 mt-2 leading-relaxed">
+            國內知名修車保養網路平台｜歐系車與特斯拉車主限定「安心修車與比價 VIP」專屬服務
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-center gap-4 text-base sm:text-lg font-bold">
+          <a href="http://www.carce.cc" target="_blank" rel="noopener noreferrer" class="text-slate-200 hover:text-white underline decoration-slate-500 transition-colors">
+            車勢網官方網站 (www.carce.cc)
+          </a>
+          <span class="text-slate-600">|</span>
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLSdKxArsAdQmLEEohK2QYsk025002uIhvvJISl6EPLCjd_25JQ/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:text-amber-300 transition-colors">
+            申請 VIP 表單
+          </a>
+          <span class="text-slate-600">|</span>
+          <a href="https://lin.ee/84f98aG" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:text-emerald-300 transition-colors">
+            車主專用 LINE
+          </a>
+        </div>
+      </div>
+
+      <div class="mt-8 pt-6 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-3 text-base text-slate-400">
+        <p>© 2014 - 2026 車勢股份有限公司 版權所有 All Rights Reserved.</p>
+        <p>本 VIP 方案採單一車輛（車牌/車身號碼）年費制，實際車況須進場由專業技師檢測。</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== 手機/平板底部固定雙按鈕列 (Mobile Fixed Bottom CTA Bar) ==================== -->
+  <div class="fixed bottom-0 inset-x-0 z-40 lg:hidden bg-white/95 backdrop-blur-md border-t border-slate-200 px-3 py-2.5 shadow-[0_-4px_12px_rgba(0,0,0,0.08)]">
+    <div class="grid grid-cols-2 gap-2.5 max-w-xl mx-auto">
+      <a href="https://lin.ee/84f98aG" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-1.5 py-3 px-3 min-h-[52px] rounded-xl bg-carce-line hover:bg-carce-lineHover text-white font-bold text-base sm:text-lg shadow-sm text-center">
+        車主專用LINE
+      </a>
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSdKxArsAdQmLEEohK2QYsk025002uIhvvJISl6EPLCjd_25JQ/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-1.5 py-3 px-3 min-h-[52px] rounded-xl bg-carce-orange hover:bg-carce-orangeHover text-white font-bold text-base sm:text-lg shadow-sm text-center">
+        申請VIP表單
+      </a>
+    </div>
+  </div>
+
+  <!-- ==================== 互動腳本 ==================== -->
+  <script>
+    // 手機版漢堡選單切換
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuIconOpen = document.getElementById('menu-icon-open');
+    const menuIconClose = document.getElementById('menu-icon-close');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.contains('hidden');
+      if (isHidden) {
+        mobileMenu.classList.remove('hidden');
+        menuIconOpen.classList.add('hidden');
+        menuIconClose.classList.remove('hidden');
+      } else {
+        closeMobileMenu();
+      }
+    });
+
+    function closeMobileMenu() {
+      mobileMenu.classList.add('hidden');
+      menuIconOpen.classList.remove('hidden');
+      menuIconClose.classList.add('hidden');
+    }
+
+    // 支援 ESC 鍵關閉手機版選單
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeMobileMenu();
+      }
+    });
+  </script>
+</body>
+</html>
